@@ -232,4 +232,25 @@ Geen websitebestanden gewijzigd.
 h
 
 </details>
+
+<details>
+<summary>28-11-2026 14:04:24 (UTC+01:00) | Opslaan | Oshawott889 | 6 gewijzigde bestanden (+3/−0; 5 binair)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 8
+- **Vorige opgeslagen versie:** [095425df1e3fdaf55bc1d60a0dedba28f1e14325](https://github.com/Oshawott889/Htmlweekopdracht2/commit/095425df1e3fdaf55bc1d60a0dedba28f1e14325)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| fietsen.jpg | Nieuw (binair) | — | — |
+| index.html | Aangepast | 3 | 0 |
+| rog.jpg | Nieuw (binair) | — | — |
+| stoplicht.jpg | Nieuw (binair) | — | — |
+| terschelling.jpg | Nieuw (binair) | — | — |
+| water.jpg | Nieuw (binair) | — | — |
+
+Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
+
+</details>
 <!-- arhc-weblab:log:end -->
