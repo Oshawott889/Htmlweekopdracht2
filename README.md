@@ -523,4 +523,18 @@ k
 | index.html | Aangepast | 4 | 0 |
 
 </details>
+
+<details>
+<summary>28-11-2026 14:14:47 (UTC+01:00) | Opslaan | Oshawott889 | 1 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 8
+- **Vorige opgeslagen versie:** [5386d73d904f15c71c31cd1f8f378d89cb957911](https://github.com/Oshawott889/Htmlweekopdracht2/commit/5386d73d904f15c71c31cd1f8f378d89cb957911)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 1 | 1 |
+
+</details>
 <!-- arhc-weblab:log:end -->
