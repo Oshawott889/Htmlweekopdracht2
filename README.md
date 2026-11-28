@@ -94,4 +94,18 @@ Geen websitebestanden gewijzigd.
 k
 
 </details>
+
+<details>
+<summary>28-11-2026 13:38:02 (UTC+01:00) | Opslaan | Oshawott889 | 1 gewijzigde bestanden (+2/−2)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 3
+- **Vorige opgeslagen versie:** [919f8daacd5083962e8b0dc792421f2f9b0c8427](https://github.com/Oshawott889/Htmlweekopdracht2/commit/919f8daacd5083962e8b0dc792421f2f9b0c8427)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 2 | 2 |
+
+</details>
 <!-- arhc-weblab:log:end -->
