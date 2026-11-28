@@ -34,4 +34,20 @@ Nieuwe gebeurtenissen gebruiken de tijdzone Europe/Amsterdam met UTC-offset. Een
 Geen websitebestanden gewijzigd.
 
 </details>
+
+<details>
+<summary>28-11-2026 13:34:12 (UTC+01:00) | Opslaan | Oshawott889 | 3 gewijzigde bestanden (+28/−0)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 3
+- **Vorige opgeslagen versie:** [3d2b072c5fb396f058227a32ca670cda5e3d1b2e](https://github.com/Oshawott889/Htmlweekopdracht2/commit/3d2b072c5fb396f058227a32ca670cda5e3d1b2e)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Nieuw | 23 | 0 |
+| script.js | Nieuw | 1 | 0 |
+| style.css | Nieuw | 4 | 0 |
+
+</details>
 <!-- arhc-weblab:log:end -->
