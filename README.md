@@ -885,4 +885,19 @@ k
 | Voorbeelden.html | Aangepast | 2 | 1 |
 
 </details>
+
+<details>
+<summary>04-12-2026 13:56:51 (UTC+01:00) | Opslaan | Oshawott889 | 2 gewijzigde bestanden (+29/−12)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [3824d1cb4ad28f0e4ef47701cb0822dbe8610c9d](https://github.com/Oshawott889/Htmlweekopdracht2/commit/3824d1cb4ad28f0e4ef47701cb0822dbe8610c9d)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 7 | 12 |
+| locaties.html | Nieuw | 22 | 0 |
+
+</details>
 <!-- arhc-weblab:log:end -->
