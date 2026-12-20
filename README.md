@@ -1144,4 +1144,19 @@ Dat het werkt hopelijk - testen en fixen
 Geen websitebestanden gewijzigd.
 
 </details>
+
+<details>
+<summary>20-12-2026 12:40:39 (UTC+01:00) | Opslaan | Oshawott889 | 2 gewijzigde bestanden (+18/−4)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [1bb487057b5b393b3d59cfaa5edf68c57c01a6e1](https://github.com/Oshawott889/Htmlweekopdracht2/commit/1bb487057b5b393b3d59cfaa5edf68c57c01a6e1)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| locaties.html | Aangepast | 8 | 3 |
+| Voorbeelden.html | Aangepast | 10 | 1 |
+
+</details>
 <!-- arhc-weblab:log:end -->
