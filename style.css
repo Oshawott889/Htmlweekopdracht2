@@ -1,8 +1,7 @@
 body {
   font-family: Comic sans Ms;
   margin: 2rem;
-  Background-color: <img src="woepie2.jpg" alt="achtergrond website"
-   title="achtergrond." width="220" height="150">
+  Background-image: url:"woepie2.jpg"
   Font-size: 14; 
   color: rgba(41, 41, 62, 0.909) ; 
 rgba(114, 245, 210, 0.352); 
