@@ -1404,4 +1404,18 @@ Dat het werkt hopelijk - testen en fixen
 | over onze website.html | Aangepast | 1 | 1 |
 
 </details>
+
+<details>
+<summary>20-12-2026 14:32:00 (UTC+01:00) | Opslaan | Oshawott889 | 1 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 11
+- **Vorige opgeslagen versie:** [e1d653361a0504263e79ac93e0b20c74484d2018](https://github.com/Oshawott889/Htmlweekopdracht2/commit/e1d653361a0504263e79ac93e0b20c74484d2018)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 1 | 1 |
+
+</details>
 <!-- arhc-weblab:log:end -->
