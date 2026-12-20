@@ -1782,4 +1782,18 @@ Dat het werkt hopelijk - testen en fixen
 | style.css | Aangepast | 1 | 1 |
 
 </details>
+
+<details>
+<summary>20-12-2026 15:11:02 (UTC+01:00) | Opslaan | Oshawott889 | 1 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 12
+- **Vorige opgeslagen versie:** [8351050e2d72110cfd483b49a26c823ac37e45fd](https://github.com/Oshawott889/Htmlweekopdracht2/commit/8351050e2d72110cfd483b49a26c823ac37e45fd)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 1 | 1 |
+
+</details>
 <!-- arhc-weblab:log:end -->
