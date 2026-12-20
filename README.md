@@ -1629,4 +1629,21 @@ Dat het werkt hopelijk - testen en fixen
 | style.css | Aangepast | 4 | 1 |
 
 </details>
+
+<details>
+<summary>20-12-2026 15:05:13 (UTC+01:00) | Opslaan | Oshawott889 | 2 gewijzigde bestanden (+2/−1; 1 binair)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 12
+- **Vorige opgeslagen versie:** [3605d40014318a0b59b52664f275d90715251f3f](https://github.com/Oshawott889/Htmlweekopdracht2/commit/3605d40014318a0b59b52664f275d90715251f3f)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 2 | 1 |
+| woepie2.jpg | Nieuw (binair) | — | — |
+
+Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
+
+</details>
 <!-- arhc-weblab:log:end -->
