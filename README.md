@@ -1478,4 +1478,21 @@ Dat het werkt hopelijk - testen en fixen
 | style.css | Aangepast | 1 | 1 |
 
 </details>
+
+<details>
+<summary>20-12-2026 14:51:06 (UTC+01:00) | Opslaan | Oshawott889 | 4 gewijzigde bestanden (+4/−1)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 11
+- **Vorige opgeslagen versie:** [ee5f4948f52617a86baa4daafb8650418eb76747](https://github.com/Oshawott889/Htmlweekopdracht2/commit/ee5f4948f52617a86baa4daafb8650418eb76747)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| locaties.html | Aangepast | 1 | 0 |
+| over onze website.html | Aangepast | 1 | 0 |
+| style.css | Aangepast | 1 | 1 |
+| Voorbeelden.html | Aangepast | 1 | 0 |
+
+</details>
 <!-- arhc-weblab:log:end -->
