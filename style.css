@@ -1,5 +1,8 @@
 body {
   font-family: Comic sans Ms;
   margin: 2rem;
-  Background-color: rgba(114, 245, 210, 0.352)  
+  Background-color: rgba(114, 245, 210, 0.352); 
+  Font-size: 14; 
+  color: rgba(41, 41, 62, 0.909) ; 
+
 }
