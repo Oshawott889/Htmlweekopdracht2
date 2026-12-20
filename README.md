@@ -1982,4 +1982,23 @@ Geen websitebestanden gewijzigd.
 Dat het werkt hopelijk - testen en fixen
 
 </details>
+
+<details>
+<summary>20-12-2026 15:25:44 (UTC+01:00) | Opslaan | Oshawott889 | 4 gewijzigde bestanden (+2/−2; 3 binair)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 13
+- **Vorige opgeslagen versie:** [f73cb905b834379d2cf9eb12425e51bd75fec79f](https://github.com/Oshawott889/Htmlweekopdracht2/commit/f73cb905b834379d2cf9eb12425e51bd75fec79f)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| Screenshot 2026-12-20 15.23.41.png | Nieuw (binair) | — | — |
+| style.css | Aangepast | 2 | 2 |
+| Totoro.jpg | Verwijderd (binair) | — | — |
+| woepie2.jpg | Verwijderd (binair) | — | — |
+
+Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
+
+</details>
 <!-- arhc-weblab:log:end -->
