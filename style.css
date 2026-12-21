@@ -36,6 +36,7 @@ border-color: rgb(165, 165, 219)  }
 
 main {
     display: flex;
+    width: 100%;
 }
 
 section {
