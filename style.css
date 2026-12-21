@@ -33,3 +33,13 @@ main {background-color: rgb(207, 207, 249);
 font-size: 21px;
 border-style: solid;
 border-color: rgb(165, 165, 219)  }
+
+main {
+    display: flex;
+}
+
+section {
+    width: 70%;
+    background-color: rgb(192, 230, 243);
+}
+
