@@ -3068,4 +3068,18 @@ Dat het werkt hopelijk - testen en fixen
 Dat het werkt hopelijk - testen en fixen
 
 </details>
+
+<details>
+<summary>21-12-2026 15:21:26 (UTC+01:00) | Opslaan | Oshawott889 | 1 gewijzigde bestanden (+1/−2)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 13
+- **Vorige opgeslagen versie:** [efb538c7c289c9394740e61afc0609207a21354d](https://github.com/Oshawott889/Htmlweekopdracht2/commit/efb538c7c289c9394740e61afc0609207a21354d)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| over onze website.html | Aangepast | 1 | 2 |
+
+</details>
 <!-- arhc-weblab:log:end -->
