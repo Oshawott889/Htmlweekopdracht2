@@ -29,8 +29,7 @@ nav ul li a:hover {
   background-color: rgba(251, 153, 185, 0.593);
   font-size: 18px;
 }
-section h1 p em strong {background-color: rgb(207, 207, 249);
+h1 {background-color: rgb(207, 207, 249);
 font-size: 21px;
 border-style: solid;
 border-color: rgb(165, 165, 219)  }
- <style> h1 { color: rgba(52, 4, 4, 0.702); } </style>
