@@ -23,5 +23,9 @@ nav ul {
   }
 nav ul li a {
       text-decoration: none;
-	 color: rgb(71, 63, 50);
+	    color: rgb(71, 63, 50);
   }
+nav ul li a:hover {
+  background-color: rgba(251, 153, 185, 0.593);
+  font-size: 18px;
+}
