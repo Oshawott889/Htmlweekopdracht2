@@ -2131,4 +2131,18 @@ Geen websitebestanden gewijzigd.
 Dat het werkt hopelijk - testen en fixen
 
 </details>
+
+<details>
+<summary>21-12-2026 12:37:36 (UTC+01:00) | Opslaan | Oshawott889 | 1 gewijzigde bestanden (+1/−2)</summary>
+
+- **Uitgevoerd door:** Oshawott889
+- **Branch:** main
+- **Websitebestanden na deze actie:** 13
+- **Vorige opgeslagen versie:** [282ae2cf0b9e207b9eb3fb529ac602d2cacf939e](https://github.com/Oshawott889/Htmlweekopdracht2/commit/282ae2cf0b9e207b9eb3fb529ac602d2cacf939e)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| over onze website.html | Aangepast | 1 | 2 |
+
+</details>
 <!-- arhc-weblab:log:end -->
